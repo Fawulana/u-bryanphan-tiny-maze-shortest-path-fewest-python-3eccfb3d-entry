@@ -1,3 +1,3 @@
-[![](https://make.fun/badge/u-bryanphan-tiny-maze-shortest-path-fewest-python-3eccfb3d.svg)](https://make.fun/bounty/u-bryanphan-tiny-maze-shortest-path-fewest-python-3eccfb3d)
-[![](https://make.fun/badge/u-bryanphan-tiny-maze-shortest-path-fewest-python-3eccfb3d/Fawulana/u-bryanphan-tiny-maze-shortest-path-fewest-python-3eccfb3d-entry/rank.svg)](https://make.fun/bounty/u-bryanphan-tiny-maze-shortest-path-fewest-python-3eccfb3d/leaderboard)
-[![](https://make.fun/badge/u-bryanphan-tiny-maze-shortest-path-fewest-python-3eccfb3d/Fawulana/u-bryanphan-tiny-maze-shortest-path-fewest-python-3eccfb3d-entry/reward.svg)](https://make.fun/bounty/u-bryanphan-tiny-maze-shortest-path-fewest-python-3eccfb3d)
+![](https://make.fun/badge/u-bryanphan-tiny-maze-shortest-path-fewest-python-3eccfb3d.svg)
+![](https://make.fun/badge/u-bryanphan-tiny-maze-shortest-path-fewest-python-3eccfb3d/Fawulana/u-bryanphan-tiny-maze-shortest-path-fewest-python-3eccfb3d-entry/rank.svg)
+![](https://make.fun/badge/u-bryanphan-tiny-maze-shortest-path-fewest-python-3eccfb3d/Fawulana/u-bryanphan-tiny-maze-shortest-path-fewest-python-3eccfb3d-entry/reward.svg)
